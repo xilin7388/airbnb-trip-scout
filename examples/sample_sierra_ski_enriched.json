@@ -1,0 +1,109 @@
+{
+  "trip": {
+    "area": "Sierra Mountain Resort Area (Sample)",
+    "dates": "Sample 5-Night Winter Window",
+    "nights": 5,
+    "group_size": 12,
+    "stretch_group_size": 16,
+    "season": "winter"
+  },
+  "filters": {
+    "allow_sofa_beds": false,
+    "min_bathrooms": 3.0
+  },
+  "targets": [
+    {
+      "label": "Mountain Ski Base",
+      "address": "Ski Base Village, South Lake Tahoe, CA",
+      "short_address": "Ski Base",
+      "lat": 38.955333,
+      "lng": -119.942664
+    }
+  ],
+  "listings": [
+    {
+      "room_id": "demo-1001",
+      "title": "Alpine Ridge Chalet - Private Hot Tub",
+      "location": "South Lake Tahoe, CA",
+      "estimated_address": "Near Timberline Way, South Lake Tahoe",
+      "lat": 38.9512,
+      "lng": -119.9491,
+      "bathrooms": 4.5,
+      "airbnb_max_guests": 12,
+      "bed_breakdown": "Bedroom 1: 1 king bed; Bedroom 2: 1 king bed; Bedroom 3: 2 queen beds; Bedroom 4: 2 bunk beds",
+      "stay_total_usd": 7140,
+      "rating": "4.96 (84)",
+      "cancellation": "Free cancellation 30 days before check-in",
+      "agent_rating": 9.2,
+      "agent_rationale": "Private hot tub, EV garage, 4-min walk to shuttle; top overall balance",
+      "notes": "All-in incl. 14% local lodging tax · Private hot tub · 2-car garage w/ EV charger",
+      "url": "https://example.com/listings/demo-1001",
+      "routes": {
+        "Mountain Ski Base": {
+          "miles": 0.5,
+          "minutes": 2,
+          "direction": "SE",
+          "estimated": false,
+          "winter_route": false,
+          "gmaps_url": "https://www.google.com/maps/dir/?api=1&origin=38.95120%2C-119.94910&destination=38.955333%2C-119.942664"
+        }
+      }
+    },
+    {
+      "room_id": "demo-1002",
+      "title": "Sierra Pine Townhome - 4 King Suites",
+      "location": "South Lake Tahoe, CA",
+      "estimated_address": "Near Meadow Ridge Dr, South Lake Tahoe",
+      "lat": 38.9504,
+      "lng": -119.9518,
+      "bathrooms": 3.5,
+      "airbnb_max_guests": 12,
+      "bed_breakdown": "Bedroom 1: 1 king bed; Bedroom 2: 1 king bed; Bedroom 3: 1 king bed; Bedroom 4: 1 king bed; Lower lounge: 2 bunk beds",
+      "stay_total_usd": 6840,
+      "rating": "4.91 (42)",
+      "cancellation": "Partial refund up to 30 days before check-in",
+      "agent_rating": 8.8,
+      "agent_rationale": "Cheapest w/ shared hot tubs & 4 kings; catch: 4 bunk spots in open lounge",
+      "notes": "All-in incl. 14% local lodging tax · 2 shared hot tubs · Free ski shuttle",
+      "url": "https://example.com/listings/demo-1002",
+      "routes": {
+        "Mountain Ski Base": {
+          "miles": 0.6,
+          "minutes": 2,
+          "direction": "SW",
+          "estimated": false,
+          "winter_route": false,
+          "gmaps_url": "https://www.google.com/maps/dir/?api=1&origin=38.95040%2C-119.95180&destination=38.955333%2C-119.942664"
+        }
+      }
+    },
+    {
+      "room_id": "demo-1003",
+      "title": "Emerald Valley Cabin - Mountain Views",
+      "location": "South Lake Tahoe, CA",
+      "estimated_address": "Near Old Pass Rd, South Lake Tahoe",
+      "lat": 38.9321,
+      "lng": -119.9882,
+      "bathrooms": 3.0,
+      "airbnb_max_guests": 12,
+      "bed_breakdown": "Bedroom 1: 1 king bed; Bedroom 2: 1 queen bed; Bedroom 3: 1 queen bed; Bedroom 4: 2 queen beds; Bedroom 5: 2 single beds",
+      "stay_total_usd": 6600,
+      "rating": "4.82 (19)",
+      "cancellation": "Free cancellation 30 days before check-in",
+      "agent_rating": 7.6,
+      "agent_rationale": "Lowest $/pp, but winter reroute avoids closed pass (+6m) & 3 baths tight for 12",
+      "notes": "All-in incl. 14% local lodging tax · Winter reroute via plowed highway",
+      "url": "https://example.com/listings/demo-1003",
+      "routes": {
+        "Mountain Ski Base": {
+          "miles": 4.2,
+          "minutes": 11,
+          "direction": "W",
+          "estimated": false,
+          "winter_route": true,
+          "gmaps_url": "https://www.google.com/maps/dir/?api=1&origin=38.93210%2C-119.98820&destination=38.955333%2C-119.942664"
+        }
+      }
+    }
+  ]
+}
